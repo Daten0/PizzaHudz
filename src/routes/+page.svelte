@@ -147,7 +147,7 @@
       
       <p class="text-lg md:text-xl text-gray-600 max-w-2xl opacity-0 animate-slide-up" style="animation-delay: 1s">
         Experience the taste of authentic Italian pizza made with passion and the finest ingredients. 
-        At PizzaHudz, we bring the oven-fired perfection right to your doorstep.
+        At UmmahFoodz, we bring the oven-fired perfection right to your doorstep.
       </p>
     </div>
 
@@ -348,7 +348,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
-          <span class="text-gray-400">@2025 PizzaHudz</span>
+          <span class="text-gray-400">@2025 UmmahFoodz</span>
         </div>
       </div>
       
@@ -394,7 +394,7 @@
     
     <!-- Bottom note -->
     <div class="mt-8 text-center text-gray-500 text-sm">
-      <p>Made with ❤️ for pizza lovers everywhere</p>
+      <p>Made with ❤️ for food lovers everywhere</p>
     </div>
   </div>
 </div>
