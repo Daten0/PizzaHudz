@@ -146,7 +146,7 @@
       </h1>
       
       <p class="text-lg md:text-xl text-gray-600 max-w-2xl opacity-0 animate-slide-up" style="animation-delay: 1s">
-        Experience the taste of authentic Italian pizza made with passion and the finest ingredients. 
+        Experience the taste of authentic foods for student made with passion and the love. 
         At UmmahFoodz, we bring the oven-fired perfection right to your doorstep.
       </p>
     </div>
