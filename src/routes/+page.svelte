@@ -1,5 +1,17 @@
 <script lang="ts">
   import { goto } from "$app/navigation";
+  // Main Img import
+  import logo from '$lib/assets/Img/logo.png';
+  import PizzaIcon from '$lib/assets/Img/PizzaIcon.png';
+
+  // MenuImg import
+  import SosisChed from '$lib/assets/MenuImg/Sosis_cheddar.jpeg';
+  import MozarellSosis from '$lib/assets/MenuImg/Sosis_moza.png';
+  import CheeseLove from '$lib/assets/MenuImg/Cheese_Lovers.jpeg';
+  import ChickenSupreme from '$lib/assets/MenuImg/Chicken_supreme.jpeg';
+  import Bakso from '$lib/assets/MenuImg/Bakso.jpeg';
+  import Sosis from '$lib/assets/MenuImg/Sosis.jpeg';
+
 
   // Pizzas Array
   const pizzas = [
@@ -8,28 +20,28 @@
       name: "Cheddar Sosis",
       description: "Pizza dengan topping Keju Cheddar dan Sosis",
       price: "15.000",
-      image: "/images/pepperoni.jpg" // Update with actual image path
+      image: SosisChed // Update with actual image path
     },
     {
       id: 2,
       name: "Mozarella Sosis",
       description: "Pizza dengan topping Keju Mozarella dan Sosis",
       price: "18.000",
-      image: "/images/vegetarian.jpg"
+      image: MozarellSosis
     },
     {
       id: 3,
       name: "Cheese Lovers",
       description: "Pizza dengan perpaduan keju Cheddar + Mozarella",
       price: "25.000",
-      image: "/images/cheese.jpg"
+      image: CheeseLove
     },
     {
       id: 4,
       name: "Chicken Supreme",
       description: "Pizza dengan topping keju, ayam suwir, dan Sosis",
       price: "30.000",
-      image: "/images/meatlovers.jpg"
+      image: ChickenSupreme
     }
   ];
 
@@ -40,14 +52,14 @@
       name: "Bakso",
       description: "Original/Digoreng/Dibakar",
       price: "10.000",
-      image: "/images/pepperoni.jpg" // Update with actual image path
+      image: Bakso // Update with actual image path
     },
     {
       id: 2,
       name: "Sosis",
       description: "Digoreng/Dibakar",
       price: "10.000",
-      image: "/images/vegetarian.jpg"
+      image: Sosis
     }
   ];
 
@@ -104,9 +116,8 @@
   <!-- Left section with logo and title -->
   <div class="flex items-center gap-4">
     <!-- Circular logo -->
-    <div class="flex h-16 w-16 items-center justify-center rounded-full bg-red-600">
-      <span class="text-xl font-bold text-white"><img src="lib/assets/Img/logo_pizzaHudz.jpeg" alt="logo" /></span>
-
+    <div class="flex h-15 w-15 rounded-full items-center justify-center bg-red-600">
+      <span class="text-xl font-bold text-white"><img src={logo} alt="logo" /></span>
     </div>
     
     <!-- Primary header -->
@@ -192,7 +203,7 @@
       <div class="flex flex-col items-center">
         <!-- Logo -->
         <div class="w-32 h-32 rounded-full bg-gradient-to-br from-red-500 to-orange-500 flex items-center justify-center mb-6">
-          <span class="text-5xl font-bold text-white"><img src="../assets/Img/PizzaIcon.png" alt="Icon"/></span>
+          <span class="text-5xl font-bold text-white"><img src={PizzaIcon} alt="Icon"/></span>
         </div>
     
         <h2 class="text-3xl font-bold text-gray-800 mb-2">UmmahFoodz</h2>
@@ -251,10 +262,9 @@
   <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-4 md:gap-8">
     {#each pizzas as pizza (pizza.id)}
       <div class="bg-white rounded-xl md:rounded-2xl shadow-md md:shadow-lg overflow-hidden transform transition duration-300 hover:scale-[1.02]">
-        <div class="h-32 md:h-48 bg-gradient-to-r from-red-100 to-orange-100 flex items-center justify-center">
-          <img src={pizza.image} alt={pizza.name} class="w-24 h-24 md:w-32 md:h-32 object-contain" />
+        <div class="md:h-88 bg-gradient-to-r from-red-100 to-orange-100 flex items-center justify-center">
+          <img src={pizza.image} alt={pizza.name} class="w-full h-full object-cover" />
         </div>
-        
         <div class="p-4 md:p-6">
           <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-1 md:mb-2">{pizza.name}</h3>
           <p class="text-xs md:text-sm text-gray-600 mb-2 md:mb-4">{pizza.description}</p>
@@ -281,8 +291,8 @@
   <div class="grid grid-cols md:grid-cols-2 lg:grid-cols-2 gap-8">
     {#each Snacks as Snack (Snack.id)}
       <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
-        <div class="h-48 bg-gradient-to-r from-red-100 to-orange-100 flex items-center justify-center">
-          <img src={Snack.image} alt={Snack.name} class="w-32 h-32 object-contain" />
+        <div class="md:h-88 bg-gradient-to-r from-red-100 to-orange-100 flex items-center justify-center">
+          <img src={Snack.image} alt={Snack.name} class="w-full h-full object-cover" />
         </div>
         
         <div class="p-6">
@@ -310,7 +320,7 @@
   <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-8">
     {#each drinks as drink (drink.id)}
       <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
-        <div class="h-48 bg-gradient-to-r from-red-100 to-orange-100 flex items-center justify-center">
+        <div class="h-48 md:h-88 bg-gradient-to-r from-red-100 to-orange-100 flex items-center justify-center">
           <img src={drink.image} alt={drink.name} class="w-32 h-32 object-contain" />
         </div>
         
